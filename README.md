@@ -33,8 +33,21 @@ Rent takes about half of all spending. Two large expenses (rent and meat) make u
 - Cross-checking totals (the SUMIF total matches the SUM total)
 - Sorting, filtering, pivot tables and pie charts
 
+## Budget vs Actual (Sheet3)
+
+Uses XLOOKUP to pull each category's actual spending from Sheet1, then compares it with the budget.
+
+| Category | Budget | Actual | Difference | Status |
+|---|---|---|---|---|
+| Food | 2000 | 1980 | 20 | OK |
+| Rent | 2500 | 2500 | 0 | OK |
+| Utilities | 250 | 295 | -45 | Over |
+| Supplies | 200 | 155 | 45 | OK |
+
+Only Utilities went over budget this month (by 45).
+
 ## Files
 
-- `shop_expenses.xlsx`: the Excel workbook (Sheet1: data, formulas and chart; Sheet2: pivot table)
+- shop_expenses.xlsx: the Excel workbook (Sheet1: data, formulas and chart; Sheet2: pivot table; Sheet3: budget vs actual)
 
 Made with free Excel for the web.
